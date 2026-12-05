@@ -1,0 +1,276 @@
+[
+    {
+        "id": 1,
+        "channel": "UPI",
+        "location": "Hyderabad",
+        "amount": 2500,
+        "status": "SUCCESS",
+        "responseTime": 1.2,
+        "timestamp": "2026-09-04T09:10:00"
+    },
+    {
+        "id": 2,
+        "channel": "UPI",
+        "location": "Vijayawada",
+        "amount": 4500,
+        "status": "FAILED",
+        "responseTime": 4.8,
+        "timestamp": "2026-09-04T09:15:00"
+    },
+    {
+        "id": 3,
+        "channel": "UPI",
+        "location": "Guntur",
+        "amount": 1800,
+        "status": "SUCCESS",
+        "responseTime": 1.5,
+        "timestamp": "2026-09-04T09:20:00"
+    },
+    {
+        "id": 4,
+        "channel": "UPI",
+        "location": "Pune",
+        "amount": 6200,
+        "status": "FAILED",
+        "responseTime": 5.1,
+        "timestamp": "2026-09-04T09:25:00"
+    },
+    {
+        "id": 5,
+        "channel": "UPI",
+        "location": "Hyderabad",
+        "amount": 3200,
+        "status": "SUCCESS",
+        "responseTime": 1.4,
+        "timestamp": "2026-09-04T09:30:00"
+    },
+    {
+        "id": 6,
+        "channel": "UPI",
+        "location": "Vijayawada",
+        "amount": 2100,
+        "status": "SUCCESS",
+        "responseTime": 1.6,
+        "timestamp": "2026-09-04T09:35:00"
+    },
+
+    {
+        "id": 7,
+        "channel": "ATM",
+        "location": "Chennai",
+        "amount": 5000,
+        "status": "SUCCESS",
+        "responseTime": 2.1,
+        "timestamp": "2026-09-04T09:40:00"
+    },
+    {
+        "id": 8,
+        "channel": "ATM",
+        "location": "Tirupati",
+        "amount": 8000,
+        "status": "FAILED",
+        "responseTime": 5.2,
+        "timestamp": "2026-09-04T09:45:00"
+    },
+    {
+        "id": 9,
+        "channel": "ATM",
+        "location": "Nellore",
+        "amount": 3000,
+        "status": "FAILED",
+        "responseTime": 4.9,
+        "timestamp": "2026-09-04T09:50:00"
+    },
+    {
+        "id": 10,
+        "channel": "ATM",
+        "location": "Chennai",
+        "amount": 6000,
+        "status": "SUCCESS",
+        "responseTime": 2.0,
+        "timestamp": "2026-09-04T09:55:00"
+    },
+    {
+        "id": 11,
+        "channel": "ATM",
+        "location": "Tirupati",
+        "amount": 4500,
+        "status": "FAILED",
+        "responseTime": 5.5,
+        "timestamp": "2026-09-04T10:00:00"
+    },
+    {
+        "id": 12,
+        "channel": "ATM",
+        "location": "Nellore",
+        "amount": 2000,
+        "status": "SUCCESS",
+        "responseTime": 2.2,
+        "timestamp": "2026-09-04T10:05:00"
+    },
+
+    {
+        "id": 13,
+        "channel": "Internet Banking",
+        "location": "Mumbai",
+        "amount": 15000,
+        "status": "SUCCESS",
+        "responseTime": 1.8,
+        "timestamp": "2026-09-04T10:10:00"
+    },
+    {
+        "id": 14,
+        "channel": "Internet Banking",
+        "location": "Pune",
+        "amount": 22000,
+        "status": "SUCCESS",
+        "responseTime": 2.0,
+        "timestamp": "2026-09-04T10:15:00"
+    },
+    {
+        "id": 15,
+        "channel": "Internet Banking",
+        "location": "Mumbai",
+        "amount": 18000,
+        "status": "FAILED",
+        "responseTime": 4.5,
+        "timestamp": "2026-09-04T10:20:00"
+    },
+    {
+        "id": 16,
+        "channel": "Internet Banking",
+        "location": "Delhi",
+        "amount": 12000,
+        "status": "SUCCESS",
+        "responseTime": 1.9,
+        "timestamp": "2026-09-04T10:25:00"
+    },
+    {
+        "id": 17,
+        "channel": "Internet Banking",
+        "location": "Pune",
+        "amount": 9000,
+        "status": "SUCCESS",
+        "responseTime": 2.1,
+        "timestamp": "2026-09-04T10:30:00"
+    },
+    {
+        "id": 18,
+        "channel": "Internet Banking",
+        "location": "Delhi",
+        "amount": 16000,
+        "status": "SUCCESS",
+        "responseTime": 1.7,
+        "timestamp": "2026-09-04T10:35:00"
+    },
+
+    {
+        "id": 19,
+        "channel": "Mobile Banking",
+        "location": "Bangalore",
+        "amount": 3500,
+        "status": "FAILED",
+        "responseTime": 4.7,
+        "timestamp": "2026-09-04T10:40:00"
+    },
+    {
+        "id": 20,
+        "channel": "Mobile Banking",
+        "location": "Hyderabad",
+        "amount": 4200,
+        "status": "SUCCESS",
+        "responseTime": 1.5,
+        "timestamp": "2026-09-04T10:45:00"
+    },
+    {
+        "id": 21,
+        "channel": "Mobile Banking",
+        "location": "Bangalore",
+        "amount": 2800,
+        "status": "FAILED",
+        "responseTime": 5.0,
+        "timestamp": "2026-09-04T10:50:00"
+    },
+    {
+        "id": 22,
+        "channel": "Mobile Banking",
+        "location": "Chennai",
+        "amount": 5200,
+        "status": "SUCCESS",
+        "responseTime": 1.6,
+        "timestamp": "2026-09-04T10:55:00"
+    },
+    {
+        "id": 23,
+        "channel": "Mobile Banking",
+        "location": "Bangalore",
+        "amount": 3100,
+        "status": "SUCCESS",
+        "responseTime": 1.8,
+        "timestamp": "2026-09-04T11:00:00"
+    },
+    {
+        "id": 24,
+        "channel": "Mobile Banking",
+        "location": "Hyderabad",
+        "amount": 2400,
+        "status": "SUCCESS",
+        "responseTime": 1.4,
+        "timestamp": "2026-09-04T11:05:00"
+    },
+
+    {
+        "id": 25,
+        "channel": "Card / POS",
+        "location": "Mumbai",
+        "amount": 1800,
+        "status": "SUCCESS",
+        "responseTime": 1.2,
+        "timestamp": "2026-09-04T11:10:00"
+    },
+    {
+        "id": 26,
+        "channel": "Card / POS",
+        "location": "Delhi",
+        "amount": 2500,
+        "status": "SUCCESS",
+        "responseTime": 1.3,
+        "timestamp": "2026-09-04T11:15:00"
+    },
+    {
+        "id": 27,
+        "channel": "Card / POS",
+        "location": "Pune",
+        "amount": 3200,
+        "status": "SUCCESS",
+        "responseTime": 1.4,
+        "timestamp": "2026-09-04T11:20:00"
+    },
+    {
+        "id": 28,
+        "channel": "Card / POS",
+        "location": "Mumbai",
+        "amount": 4500,
+        "status": "FAILED",
+        "responseTime": 4.2,
+        "timestamp": "2026-09-04T11:25:00"
+    },
+    {
+        "id": 29,
+        "channel": "Card / POS",
+        "location": "Delhi",
+        "amount": 2800,
+        "status": "SUCCESS",
+        "responseTime": 1.5,
+        "timestamp": "2026-09-04T11:30:00"
+    },
+    {
+        "id": 30,
+        "channel": "Card / POS",
+        "location": "Pune",
+        "amount": 3700,
+        "status": "SUCCESS",
+        "responseTime": 1.3,
+        "timestamp": "2026-09-04T11:35:00"
+    }
+]
