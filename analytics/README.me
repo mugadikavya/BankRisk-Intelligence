@@ -1,0 +1,458 @@
+# BankRisk Intelligence
+
+## 1. Project Overview
+
+BankRisk Intelligence is a data-driven banking risk monitoring
+and analysis system designed to monitor digital banking
+channels, analyze transaction patterns, detect unusual
+activities, and identify potentially high-risk incidents.
+
+The system provides a centralized dashboard through which
+banking channel performance, transaction statistics,
+machine learning results, incidents, and manager alerts
+can be monitored.
+
+The project combines web development, backend API services,
+data analysis, and machine learning to demonstrate how
+technology can support banking risk monitoring.
+
+## 2. Problem Statement
+
+Digital banking services such as UPI, ATM, Internet Banking,
+Mobile Banking, and Card/POS handle large volumes of
+transactions.
+
+These channels may experience:
+- Transaction failures
+- Unusual transaction patterns
+- Increased response times
+- Channel performance degradation
+- Location-specific operational risks
+
+Monitoring these activities manually can be difficult.
+
+Therefore, BankRisk Intelligence provides a centralized
+system to analyze transaction data, identify unusual
+activities, calculate risk scores, and display alerts
+for potentially high-risk incidents.
+
+## 3. Project Objectives
+
+The main objectives are:
+
+1. Monitor multiple digital banking channels.
+2. Analyze transaction records.
+3. Identify unusual transaction activities using ML.
+4. Calculate channel risk scores.
+5. Detect and monitor incidents.
+6. Identify affected and potentially high-risk locations.
+7. Display manager alerts through the dashboard.
+8. Generate reports for analysis.
+
+## 4. Existing System
+
+In a traditional monitoring approach:
+- Transaction analysis may require manual effort.
+- Identifying unusual patterns can be time-consuming.
+- Channel performance information may be distributed
+  across different systems.
+- Incident monitoring may lack a centralized view.
+- Risk analysis may not be easily accessible to managers.
+
+## 5. Proposed System
+
+BankRisk Intelligence provides a centralized dashboard
+with the following capabilities:
+
+- Digital banking channel monitoring
+- Transaction data analysis
+- Machine learning-based anomaly detection
+- Risk score calculation
+- Incident monitoring
+- Affected location identification
+- Manager notification display
+- Report generation
+
+The system helps users understand potential risks
+through structured data and dashboard visualizations.
+
+## 6. Key Features
+
+### 6.1 Banking Channel Monitoring
+
+The application monitors five digital banking channels:
+
+- UPI
+- ATM
+- Internet Banking
+- Mobile Banking
+- Card / POS
+
+Channel information is displayed through the dashboard.
+
+### 6.2 Transaction Analysis
+
+The system reads transaction records from CSV datasets
+and processes the available transaction information.
+
+Transaction analysis helps identify:
+- Total transaction volume
+- Channel-wise transaction distribution
+- Transaction failures
+- Response time information
+- Unusual transaction records
+
+### 6.3 Machine Learning Anomaly Detection
+
+The project uses the Isolation Forest algorithm
+from Scikit-learn.
+
+The model analyzes transaction features such as:
+- Transaction amount
+- Response time
+
+It identifies records that differ significantly
+from normal transaction patterns.
+
+The output is classified into:
+- Normal
+- Unusual Activity
+
+### 6.4 Risk Score Calculation
+
+The risk engine analyzes channel performance and
+transaction-related indicators to calculate risk scores.
+
+Risk information is used to understand the relative
+risk level of banking channels and incidents.
+
+### 6.5 Incident Detection
+
+The system displays identified incidents with
+information such as:
+- Incident ID
+- Banking channel
+- Risk score
+- Failure rate
+- Number of failures
+- Affected locations
+- Incident status
+
+### 6.6 Location-Based Risk Monitoring
+
+The system displays affected locations associated
+with identified incidents.
+
+This helps users understand where potential
+banking service issues are occurring in the dataset.
+
+### 6.7 Manager Alerts
+
+The dashboard provides a manager alerts section
+to display risk-related notifications.
+
+Alerts help managers identify incidents that
+require attention.
+
+### 6.8 Report Generation
+
+The application provides a report feature
+to present analyzed banking risk information.
+
+## 7. System Architecture
+
+The project follows a frontend-backend-machine
+learning architecture.
+
+### Frontend Layer
+
+Technologies:
+- HTML
+- CSS
+- JavaScript
+
+Responsibilities:
+- Display dashboard information
+- Show banking channel health
+- Display ML results
+- Display incidents and alerts
+- Present reports
+
+### Backend Layer
+
+Technologies:
+- Node.js
+- Express.js
+- CSV Parser
+
+Responsibilities:
+- Provide REST API endpoints
+- Read transaction datasets
+- Process channel information
+- Calculate and return risk information
+- Provide incident and report data
+- Serve manager alert information
+
+### Machine Learning Layer
+
+Technologies:
+- Python
+- Pandas
+- Scikit-learn
+
+Responsibilities:
+- Read transaction datasets
+- Select relevant transaction features
+- Train Isolation Forest
+- Identify unusual transactions
+- Generate ML result CSV output
+
+### Data Layer
+
+The project uses CSV files to store and provide
+transaction information.
+
+Important dataset files:
+- transactions.csv
+- transactions_incident.csv
+- ml_results.csv
+
+## 8. Technology Stack
+
+| Component         | Technology |
+
+| Frontend          | HTML 
+| Styling           | CSS 
+| Frontend Logic    | JavaScript 
+| Backend           | Node.js 
+| Backend Framework | Express.js 
+| Data Processing   | Python 
+| ML Library        | Scikit-learn 
+| Data Analysis     | Pandas 
+| ML Algorithm      | Isolation Forest 
+| Data Storage      | CSV Files 
+| API Communication | REST APIs 
+| Development Tool  | Visual Studio Code 
+
+## 9. Machine Learning Methodology
+
+### Isolation Forest
+
+Isolation Forest is an unsupervised machine learning
+algorithm used for anomaly detection.
+
+It identifies unusual observations by isolating
+data points through randomly selected features
+and split values.
+
+Unusual observations are generally easier to isolate
+than normal observations.
+
+### Features Used
+
+The current implementation uses:
+- Amount
+- Response Time
+
+### Model Configuration
+
+Algorithm: Isolation Forest
+
+Contamination: 0.05
+
+The contamination parameter represents the expected
+proportion of anomalies used by the model configuration.
+
+### Model Output
+
+The model generates:
+- Normal transactions
+- Unusual Activity transactions
+
+The results are saved into:
+
+data/ml_results.csv
+
+## 10. API Endpoints
+
+The backend exposes the following endpoints:
+
+ Endpoint                 | Purpose |
+
+ GET /                    | Backend status 
+ GET /api/channels        | Banking channel information 
+ GET /api/transactions    | Transaction records 
+ GET /api/ml-results      | Machine learning results 
+ GET /api/incidents       | Incident information 
+ GET /api/location-risk   | Location risk information, if enabled 
+ GET /api/manager-alerts  | Manager alerts 
+ GET /api/report          | Report information 
+
+Note: The available endpoints depend on the
+registered routes in the current backend version.
+
+## 11. Project Folder Structure
+
+BankingRiskIntelligence/
+|
+|-- backend/
+|   |-- server.js
+|   |-- riskengine.js
+|   |-- package.json
+|
+|-- frontend/
+|   |-- index.html
+|   |-- style.css
+|   |-- app.js
+|
+|-- ml/
+|   |-- anomaly_detection.py
+|
+|-- data/
+|   |-- transactions.csv
+|   |-- transactions_incident.csv
+|   |-- ml_results.csv
+|
+|-- README.md
+
+## 12. Installation and Execution
+
+### Prerequisites
+
+Install:
+- Node.js
+- Python
+- Visual Studio Code
+
+### Step 1: Start the Backend
+
+Open a terminal inside the backend folder.
+
+Install dependencies:
+
+npm install
+
+Start the server:
+
+npm start
+
+Backend URL:
+
+http://localhost:5000
+
+### Step 2: Run Machine Learning
+
+Open a terminal inside the ml folder.
+
+Install required libraries if necessary:
+
+pip install pandas scikit-learn
+
+Run:
+
+python anomaly_detection.py
+
+The model generates:
+
+data/ml_results.csv
+
+### Step 3: Run the Frontend
+
+Open the frontend folder in Visual Studio Code.
+
+Open index.html using the Live Server extension.
+
+The dashboard communicates with the backend
+through the configured API URL.
+
+## 13. Expected Results
+
+The application provides:
+
+- Banking channel information
+- Transaction analysis
+- ML anomaly detection results
+- Risk scores
+- Incident information
+- Affected location details
+- Manager alert information
+- Reports
+
+The machine learning experiment previously produced
+the following result on the available UPI dataset:
+
+| Metric                  | Result |
+
+| Total UPI Transactions  | 1927 
+| Normal Transactions     | 1830 
+| Unusual Transactions    | 97 
+
+These values represent the previously processed dataset
+and may change when the input data changes.
+
+## 14. Advantages
+
+- Centralized banking risk monitoring
+- Easy-to-understand dashboard
+- Automated anomaly detection
+- Channel-wise performance analysis
+- Structured incident information
+- Location-based risk visibility
+- Manager alert display
+- Integration of web development and ML
+
+## 15. Current Limitations
+
+- The application uses uploaded sample datasets.
+- It is not connected to live banking systems.
+- ML results depend on the available dataset.
+- It does not perform real banking transactions.
+- Dashboard alerts are demonstration alerts and
+  are not equivalent to guaranteed external delivery.
+- The application is an academic prototype and
+  is not production-ready banking software.
+
+## 16. Future Enhancements
+
+Possible future improvements include:
+
+1. Integration with authorized live banking APIs.
+2. Real-time transaction stream processing.
+3. Database integration using MySQL or MongoDB.
+4. Automated email and SMS notifications.
+5. Advanced location-based risk analysis.
+6. Role-based manager authentication.
+7. Cloud deployment.
+8. Advanced ML models for anomaly detection.
+9. Historical risk trend analysis.
+10. Improved security and audit logging.
+
+## 17. Conclusion
+
+BankRisk Intelligence demonstrates how web technologies,
+data analysis, and machine learning can be combined
+to build a banking risk monitoring prototype.
+
+The system monitors digital banking channels,
+analyzes transaction datasets, identifies unusual
+activities, calculates risk information, and displays
+incident and manager alert details through a
+centralized dashboard.
+
+The project provides practical exposure to frontend
+development, backend API integration, Python-based
+machine learning, and data-driven application design.
+
+
+
+## Project Information
+
+Project Name: BankRisk Intelligence
+
+Domain: Banking Technology / FinTech
+
+Project Type: Academic Software Project
+
+Architecture: Frontend + Backend + Machine Learning
+
+Data Source: Uploaded CSV Transaction Datasets

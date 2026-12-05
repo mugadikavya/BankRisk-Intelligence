@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BankRisk Intelligence</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+
+    <aside class="sidebar">
+        <div class="logo">BankRisk</div>
+
+        <button class="menu active" id="dashboardBtn"><span>▦</span>Dashboard</button>
+        <button class="menu" id="mlAnalysisBtn"><span>◈</span>ML Analysis</button>
+        <button class="menu" id="incidentsBtn"><span>!</span>Incidents</button>
+        <button class="menu" id="reportsBtn"><span>▤</span>Reports</button>
+
+        <div class="label">BANKING CHANNELS</div>
+        <button class="menu" data-channel="UPI"><span>◉</span>UPI</button>
+        <button class="menu" data-channel="ATM"><span>▣</span>ATM</button>
+        <button class="menu" data-channel="Internet Banking"><span>◎</span>Internet Banking</button>
+        <button class="menu" data-channel="Mobile Banking"><span>▤</span>Mobile Banking</button>
+        <button class="menu" data-channel="Card / POS"><span>▰</span>Card / POS</button>
+    </aside>
+
+    <main class="main">
+
+        <header class="header">
+            <div>
+                <h1>Banking Risk Intelligence</h1>
+                <p>Monitor banking channels and identify operational risks</p>
+            </div>
+            <button class="notification" id="notificationBtn">
+                🔔
+                <span class="notification-dot"></span>
+            </button>
+        </header>
+
+        <div class="notification-panel hidden" id="notificationPanel">
+            <strong>Risk Notification</strong>
+            <p id="notificationText">Loading...</p>
+            <small id="notificationTime">Updated...</small>
+        </div>
+
+        <!-- MAIN DASHBOARD -->
+        <section id="dashboardView">
+
+            <section class="incident-alert">
+                <div class="incident-info">
+                    <div class="incident-title">ACTIVE RISK</div>
+                    <h2 id="dashboardChannel">Loading...</h2>
+                    <p id="dashboardDescription">Loading banking channel data...</p>
+                    <span class="risk" id="dashboardRisk">-</span>
+                </div>
+                <button class="view-btn" id="viewDetails">View Details</button>
+            </section>
+
+            <h2 class="section-title">Channel Health</h2>
+
+            <section class="health-box">
+                <div class="channel-row" data-channel-row="UPI">
+                    <span>UPI</span>
+                    <div class="bar-area"><div class="bar"></div></div>
+                    <strong>0%</strong>
+                </div>
+                <div class="channel-row" data-channel-row="ATM">
+                    <span>ATM</span>
+                    <div class="bar-area"><div class="bar"></div></div>
+                    <strong>0%</strong>
+                </div>
+                <div class="channel-row" data-channel-row="Internet Banking">
+                    <span>Internet Banking</span>
+                    <div class="bar-area"><div class="bar"></div></div>
+                    <strong>0%</strong>
+                </div>
+                <div class="channel-row" data-channel-row="Mobile Banking">
+                    <span>Mobile Banking</span>
+                    <div class="bar-area"><div class="bar"></div></div>
+                    <strong>0%</strong>
+                </div>
+                <div class="channel-row" data-channel-row="Card / POS">
+                    <span>Card / POS</span>
+                    <div class="bar-area"><div class="bar"></div></div>
+                    <strong>0%</strong>
+                </div>
+            </section>
+
+        </section>
+
+        <!-- SEPARATE ML ANALYSIS PAGE -->
+        <section id="mlAnalysisView" class="hidden">
+
+            <button class="back-btn" id="mlBackBtn">← Back to Dashboard</button>
+
+            <h2 class="section-title">ML Anomaly Detection</h2>
+            <p class="details-subtitle">
+                Unusual transaction analysis using the Isolation Forest model
+            </p>
+
+            <section class="ml-box">
+                <div class="ml-card">
+                    <span>Total UPI Transactions</span>
+                    <strong id="mlTotal">Loading...</strong>
+                </div>
+
+                <div class="ml-card normal-card">
+                    <span>Normal Transactions</span>
+                    <strong id="mlNormal">Loading...</strong>
+                </div>
+
+                <div class="ml-card unusual-card">
+                    <span>Unusual Activities</span>
+                    <strong id="mlUnusual">Loading...</strong>
+                </div>
+            </section>
+
+            <section class="ml-results-box">
+                <div class="table-heading">
+                    <div>
+                        <h3>Detected Unusual Transactions</h3>
+                        <p>Transactions identified by the Isolation Forest model</p>
+                    </div>
+                    <span class="ml-status">ML MODEL</span>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead id="mlTableHead">
+                            <tr><th>Transaction Details</th></tr>
+                        </thead>
+                        <tbody id="mlTableBody">
+                            <tr><td>Loading ML results...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+        </section>
+
+        <!-- DETAILS / INCIDENTS / REPORTS -->
+        <section class="details hidden" id="details">
+
+            <button class="back-btn" id="backBtn">← Back to Dashboard</button>
+
+            <div class="details-header">
+                <div class="incident-heading">
+                    <span class="big-icon" id="detailsIcon">-</span>
+                    <div>
+                        <h2 id="detailsTitle">-</h2>
+                        <p class="details-subtitle" id="detailsSubtitle">-</p>
+                    </div>
+                </div>
+                <span class="risk-badge" id="detailsRisk">-</span>
+            </div>
+
+            <div class="info-row">
+                <div class="info-box">
+                    <span>▣</span>
+                    <small>Transactions</small>
+                    <strong>-</strong>
+                </div>
+                <div class="info-box">
+                    <span>%</span>
+                    <small>Failure Rate</small>
+                    <strong>-</strong>
+                </div>
+                <div class="info-box">
+                    <span>◷</span>
+                    <small>Avg Response Time</small>
+                    <strong>-</strong>
+                </div>
+            </div>
+
+            <div class="simple-section">
+                <h3>Most Affected Areas</h3>
+                <div class="locations" id="locations"></div>
+            </div>
+
+            <div class="simple-section">
+                <h3>Incident Summary</h3>
+                <p id="incidentSummary">-</p>
+            </div>
+
+            <div class="simple-section">
+                <h3>Customer Impact</h3>
+                <p id="customerImpact">-</p>
+            </div>
+
+            <div class="simple-section">
+                <h3>Affected Service</h3>
+                <p id="affectedService">-</p>
+            </div>
+        </section>
+
+    </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
